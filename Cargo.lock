@@ -1293,19 +1293,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "example-app"
-version = "0.1.0"
-dependencies = [
- "laravel-rust",
- "mimalloc",
- "serde",
- "serde_json",
- "thiserror",
- "tokio",
- "tracing",
-]
-
-[[package]]
 name = "fake"
 version = "5.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2597,6 +2584,19 @@ dependencies = [
  "sha2",
  "tokio",
  "uuid",
+]
+
+[[package]]
+name = "laravel-rust-tuto"
+version = "0.1.0"
+dependencies = [
+ "laravel-rust",
+ "mimalloc",
+ "serde",
+ "serde_json",
+ "thiserror",
+ "tokio",
+ "tracing",
 ]
 
 [[package]]
